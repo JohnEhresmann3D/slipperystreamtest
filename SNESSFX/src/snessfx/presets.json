@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "presets": {
+    "coin_pickup": {
+      "description": "Bright two-note arpeggio blip, classic coin collect",
+      "tags": ["pickup", "positive", "short"],
+      "layers": [
+        {
+          "waveform": "pulse", "base_freq_hz": 988, "duration_ms": 220, "duty": 0.5,
+          "pitch_envelope": [
+            {"time_ms": 0, "semitone_offset": 0},
+            {"time_ms": 70, "semitone_offset": 0},
+            {"time_ms": 71, "semitone_offset": 5},
+            {"time_ms": 220, "semitone_offset": 5}
+          ]
+        }
+      ],
+      "adsr": {"attack_ms": 1, "decay_ms": 160, "sustain_level": 0.0, "release_ms": 40},
+      "crunch": {"target_sample_rate": 16000},
+      "echo": {"delay_ms": 48, "feedback": 0.2, "filter_cutoff_hz": 5000, "mix": 0.15}
+    },
+    "jump": {
+      "description": "Rising pitch sweep, springy platformer jump",
+      "tags": ["movement", "short"],
+      "layers": [
+        {
+          "waveform": "pulse", "base_freq_hz": 220, "duration_ms": 250, "duty": 0.35,
+          "pitch_envelope": [
+            {"time_ms": 0, "semitone_offset": 0},
+            {"time_ms": 250, "semitone_offset": 14}
+          ]
+        }
+      ],
+      "adsr": {"attack_ms": 2, "decay_ms": 180, "sustain_level": 0.2, "release_ms": 60},
+      "crunch": {"target_sample_rate": 16000}
+    },
+    "laser": {
+      "description": "Fast descending zap with metallic edge",
+      "tags": ["weapon", "scifi", "short"],
+      "layers": [
+        {
+          "waveform": "saw", "base_freq_hz": 1800, "duration_ms": 200,
+          "pitch_envelope": [
+            {"time_ms": 0, "semitone_offset": 0},
+            {"time_ms": 200, "semitone_offset": -26}
+          ]
+        }
+      ],
+      "adsr": {"attack_ms": 1, "decay_ms": 150, "sustain_level": 0.0, "release_ms": 40},
+      "crunch": {"target_sample_rate": 14000},
+      "echo": {"delay_ms": 32, "feedback": 0.25, "filter_cutoff_hz": 4000, "mix": 0.2}
+    },
+    "explosion": {
+      "description": "Deep noise burst with rumbling decay",
+      "tags": ["impact", "loud", "long"],
+      "layers": [
+        {"waveform": "noise", "base_freq_hz": 100, "duration_ms": 900, "gain": 1.0},
+        {
+          "waveform": "triangle", "base_freq_hz": 70, "duration_ms": 700, "gain": 0.7,
+          "pitch_envelope": [
+            {"time_ms": 0, "semitone_offset": 0},
+            {"time_ms": 700, "semitone_offset": -12}
+          ]
+        }
+      ],
+      "adsr": {"attack_ms": 2, "decay_ms": 600, "sustain_level": 0.0, "release_ms": 250},
+      "crunch": {"target_sample_rate": 10000},
+      "echo": {"delay_ms": 96, "feedback": 0.4, "filter_cutoff_hz": 2000, "mix": 0.35}
+    },
+    "menu_blip": {
+      "description": "Tiny neutral UI cursor tick",
+      "tags": ["ui", "short"],
+      "layers": [
+        {"waveform": "pulse", "base_freq_hz": 1320, "duration_ms": 60, "duty": 0.25}
+      ],
+      "adsr": {"attack_ms": 1, "decay_ms": 45, "sustain_level": 0.0, "release_ms": 10},
+      "crunch": {"target_sample_rate": 16000}
+    },
+    "powerup": {
+      "description": "Ascending sparkling arpeggio, triumphant",
+      "tags": ["pickup", "positive", "long"],
+      "layers": [
+        {
+          "waveform": "pulse", "base_freq_hz": 523, "duration_ms": 600, "duty": 0.5,
+          "pitch_envelope": [
+            {"time_ms": 0, "semitone_offset": 0},
+            {"time_ms": 140, "semitone_offset": 0},
+            {"time_ms": 141, "semitone_offset": 4},
+            {"time_ms": 280, "semitone_offset": 4},
+            {"time_ms": 281, "semitone_offset": 7},
+            {"time_ms": 420, "semitone_offset": 7},
+            {"time_ms": 421, "semitone_offset": 12},
+            {"time_ms": 600, "semitone_offset": 12}
+          ]
+        },
+        {
+          "waveform": "fm2op", "base_freq_hz": 1046, "duration_ms": 600, "gain": 0.3,
+          "fm_params": {"carrier_ratio": 1.0, "mod_ratio": 3.5, "mod_index": 1.5}
+        }
+      ],
+      "adsr": {"attack_ms": 4, "decay_ms": 350, "sustain_level": 0.4, "release_ms": 180},
+      "crunch": {"target_sample_rate": 16000},
+      "echo": {"delay_ms": 80, "feedback": 0.3, "filter_cutoff_hz": 4500, "mix": 0.25}
+    },
+    "hit": {
+      "description": "Short punchy damage thud",
+      "tags": ["impact", "short"],
+      "layers": [
+        {"waveform": "noise", "base_freq_hz": 200, "duration_ms": 140, "gain": 0.8},
+        {
+          "waveform": "triangle", "base_freq_hz": 160, "duration_ms": 140, "gain": 1.0,
+          "pitch_envelope": [
+            {"time_ms": 0, "semitone_offset": 0},
+            {"time_ms": 140, "semitone_offset": -10}
+          ]
+        }
+      ],
+      "adsr": {"attack_ms": 1, "decay_ms": 100, "sustain_level": 0.0, "release_ms": 30},
+      "crunch": {"target_sample_rate": 12000}
+    },
+    "footstep": {
+      "description": "Soft filtered noise tap",
+      "tags": ["movement", "quiet", "short"],
+      "layers": [
+        {"waveform": "noise", "base_freq_hz": 100, "duration_ms": 70, "gain": 0.5}
+      ],
+      "adsr": {"attack_ms": 2, "decay_ms": 50, "sustain_level": 0.0, "release_ms": 15},
+      "crunch": {"target_sample_rate": 9000}
+    },
+    "error": {
+      "description": "Dissonant descending buzz, denial/failure",
+      "tags": ["ui", "negative", "short"],
+      "layers": [
+        {
+          "waveform": "pulse", "base_freq_hz": 220, "duration_ms": 260, "duty": 0.15,
+          "pitch_envelope": [
+            {"time_ms": 0, "semitone_offset": 0},
+            {"time_ms": 120, "semitone_offset": 0},
+            {"time_ms": 121, "semitone_offset": -3},
+            {"time_ms": 260, "semitone_offset": -3}
+          ]
+        },
+        {"waveform": "pulse", "base_freq_hz": 233, "duration_ms": 260, "duty": 0.15, "gain": 0.7}
+      ],
+      "adsr": {"attack_ms": 1, "decay_ms": 200, "sustain_level": 0.3, "release_ms": 50},
+      "crunch": {"target_sample_rate": 14000}
+    },
+    "select": {
+      "description": "Confirming two-tone chirp for menu selection",
+      "tags": ["ui", "positive", "short"],
+      "layers": [
+        {
+          "waveform": "pulse", "base_freq_hz": 784, "duration_ms": 140, "duty": 0.5,
+          "pitch_envelope": [
+            {"time_ms": 0, "semitone_offset": 0},
+            {"time_ms": 60, "semitone_offset": 0},
+            {"time_ms": 61, "semitone_offset": 7},
+            {"time_ms": 140, "semitone_offset": 7}
+          ]
+        }
+      ],
+      "adsr": {"attack_ms": 1, "decay_ms": 100, "sustain_level": 0.0, "release_ms": 30},
+      "crunch": {"target_sample_rate": 16000}
+    }
+  }
+}

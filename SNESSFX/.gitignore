@@ -1,0 +1,24 @@
+# Slipstream governance framework (managed separately)
+slipstream/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.coverage
+
+# Rendered audio output (keep golden test references)
+out/
+*.wav
+!tests/golden/*.wav
+
+# Editor/OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

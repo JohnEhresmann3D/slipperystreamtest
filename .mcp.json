@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "snessfx": {
+      "type": "stdio",
+      "command": "D:\\Development\\Testing_Slipstream\\SNESSFX\\.venv\\Scripts\\snessfx.exe",
+      "args": [],
+      "env": {}
+    }
+  }
+}
